@@ -1,0 +1,8 @@
+//Q42. Sum of two numbers
+#include <bits/stdc++.h>
+using namespace std;
+int main() {
+    int a, b;
+    cin >> a >> b;
+    cout << a + b;
+}
